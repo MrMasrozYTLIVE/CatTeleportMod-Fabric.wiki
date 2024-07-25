@@ -1,27 +1,27 @@
 # Welcome to the CatTeleportMod-Fabric wiki!
 
 ## What is it?
-CatTeleportMod (or CTPMod) is a simple fabric modification for Minecraft. Its purpose is to manage reconnection time to automate teleportation using cat-powered contraptions.
+CatTeleportMod (or CTPMod) is a simple Fabric modification for Minecraft. Its primary purpose is to automate teleportation by managing reconnection times using cat-powered contraptions.
 
-## How to use?
-There are 5 small commands, with wich you can operate the mod:
+## How to Use CatTeleportMod
+CatTeleportMod operates with five basic commands:
 
 * **&add {PointName} {timeStartPeriod}-{timeEndPeriod}**
-> this command creates a Point (like in minimap mods) with a name and time frames you choose.
+> Creates a teleportation point with a specified name and time frames.
 
 * **&del {PointName}**
-> this command deletes Point with exact name, if there is one.
+> Deletes a teleportation point with the exact specified name.
 
 * **&list**
-> this command print out the list of existing Points with their timeframes.
+> Prints out the list of existing teleportation points along with their time frames.
 
 * **&tp {PointName}**
-> the most important command here. When you send it in the chat, you will be immediately disconnected from the server you are on. After the time period you wrote as "timeStartPeriod", you will be automatically connected back to the server.
+> Disconnects you from the server and reconnects you after the specified "timeStartPeriod". This is the primary command for automatic teleportation.
 
 * **&rc {Seconds}**
-> if you don't want to create a Point and just need to reconnect once, you should use this command. It works just like &tp, but doesn't require a Point, simply set a time in seconds.
+> Allows a one-time reconnection after a specified number of seconds without the need to create a teleportation point.
 
-## ModMenu
-You can redact existing Points and Delta parameter via ModMenu integration!
+## ModMenu Integration
+You can edit existing points and the Delta parameter through ModMenu integration!
 
-* https://modrinth.com/mod/modmenu
+[ModMenu on Modrinth](https://modrinth.com/mod/modmenu)
